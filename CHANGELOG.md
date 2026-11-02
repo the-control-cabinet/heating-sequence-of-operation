@@ -1,5 +1,8 @@
 # Changelog
 
+## [0.2.1] - 2026-11-03
+- README expanded: status, why a formal sequence, plant diagram, as-is and to-be clause summaries, setpoints, evidence from flow/return data.
+
 ## [0.2.0] - 2026-10-29
 - As-is sequence corrected from the junction box survey: radiator relay direct to the boiler switched live; UFH relay via the UF valve end switch; DHW enabled by the TS715Si (permanent ON) and switched through each cylinder's stat and cut-out; pump overrun with no automatic bypass; cut-outs verified in series.
 
