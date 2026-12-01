@@ -1,5 +1,8 @@
 # Changelog
 
+## [0.2.2] - 2026-12-01 (batch 22)
+- README: status moved from the title to the status badge; portfolio numbering replaced by the programme steps (A-F) and levels; portfolio badge links to the account page.
+
 ## [0.2.1] - 2026-11-03
 - README expanded: status, why a formal sequence, plant diagram, as-is and to-be clause summaries, setpoints, evidence from flow/return data.
 

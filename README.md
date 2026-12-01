@@ -3,7 +3,7 @@
 **A formal, written sequence of operation for the house's heating and DHW plant, in the structured style used for commercial BMS specifications: system description, operating modes, setpoints, control logic, interlocks, alarms and fail-safes, for both the current (Evohome on/off) system and the target (supervisory optimum start/stop + OpenTherm) system. It's the document a controls engineer programmes from and a commissioning engineer tests against.**
 
 [![YouTube](https://img.shields.io/badge/YouTube-The%20Control%20Cabinet-red?logo=youtube)](https://www.youtube.com/channel/UC5Cupmz7vlfcodpCX7k8iuQ)
-[![Portfolio](https://img.shields.io/badge/Portfolio-the--control--cabinet-24292f?logo=github)](https://github.com/the-control-cabinet/the-control-cabinet)
+[![Portfolio](https://img.shields.io/badge/Portfolio-the--control--cabinet-24292f?logo=github)](https://github.com/the-control-cabinet)
 ![Domain](https://img.shields.io/badge/BMS-sequence%20of%20operation-blue)
 ![Status](https://img.shields.io/badge/Status-Design%20stage-yellow)
 
