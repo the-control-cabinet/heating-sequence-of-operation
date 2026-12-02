@@ -25,6 +25,7 @@
 | **As-is sequence** (Evohome on/off), verified against the October 2026 junction box survey | ✅ Written ([doc 02](docs/02-as-is-sequence.md)) |
 | **To-be sequence** (supervisory + OpenTherm), clauses 3.1-3.11 | 📐 Draft ([doc 03](docs/03-to-be-sequence.md)); frost clause to decide |
 | Setpoints and alarms | 📐 Draft values to tune ([doc 04](docs/04-setpoints-and-alarms.md)) |
+| As-is clauses revised for the November findings (table below) | ⏳ To do |
 | Every clause cross-referenced to a commissioning test | ⏳ To do |
 
 ## Why a formal sequence of operation
@@ -57,6 +58,20 @@ flowchart LR
 | 2.4 Cycling | TPI by Evohome |
 | 2.4a Overrun | 2 min pump overrun; **no automatic bypass fitted** (the boiler manual requires one) |
 | 2.5 Safety | Boiler internal limits; cylinder high limits verified in series with each valve motor |
+
+## As-is: what the November data added
+
+Measured on the live plant since the survey; the as-is clauses ([doc 02](docs/02-as-is-sequence.md)) are to be revised to match:
+
+| Behaviour | Evidence |
+|---|---|
+| The upstairs radiator BDR91 is bound as the controller's **boiler relay** (on with the left hot water relay, off 5 min before it, never under 5 min); the underfloor BDR91 is a **zone valve** giving 48 s pulses near setpoint | [Evohome B12](https://github.com/the-control-cabinet/evohome-heating-controls-ramses-integration/blob/main/docs/B12-hub-settings-and-change-log.md#relay-roles-and-the-binding-plan-26-nov-2026) |
+| Opto input IN8 is the boiler switched live from **any** circuit (the radiator relay joint is linked until Stage 2) | [Plant doc 16 §11](https://github.com/the-control-cabinet/heating-plant-monitoring-esphome/blob/main/docs/16-boiler-states-short-cycling-and-v3.md#11-fix-and-findings-20-22-nov) |
+| Hot water: **60 °C** on both controllers, 5 K differential, upstairs hot water priority off; windows 06:00-08:30 and 18:30-21:00 | [Evohome B12](https://github.com/the-control-cabinet/evohome-heating-controls-ramses-integration/blob/main/docs/B12-hub-settings-and-change-log.md) |
+| Underfloor: advanced load scaling **off** (17 Nov): the relay's morning run 96 → 195 min, rooms finished warmer | [Evohome B9](https://github.com/the-control-cabinet/evohome-heating-controls-ramses-integration/blob/main/docs/B9-ufh-and-radiator-behaviour.md#addendum-17-18-nov-2026-als-off-and-the-hcc80r-bindings) |
+| Boiler: pump minimum speed P1 (100 %), flow 65 °C, no anti-cycle setting, cut-out at 72-73 °C with a fixed 86-120 s wait | [Plant doc 16](https://github.com/the-control-cabinet/heating-plant-monitoring-esphome/blob/main/docs/16-boiler-states-short-cycling-and-v3.md) |
+| No automatic bypass; the Master En-suite towel rail left open as the interim flow path | [Plant doc 18](https://github.com/the-control-cabinet/heating-plant-monitoring-esphome/blob/main/docs/18-bypass-trials-open-loads.md) |
+| Guest Bedroom, Guest Bathroom and Studio on permanent 12 °C overrides (unused rooms); the Play Room kept heated as a buffer for the Dining Room below | [Evohome B12](https://github.com/the-control-cabinet/evohome-heating-controls-ramses-integration/blob/main/docs/B12-hub-settings-and-change-log.md#zone-heat-demand-12-29-nov-2026-from-long-term-statistics) |
 
 ## To-be: modes
 

@@ -1,5 +1,8 @@
 # Changelog
 
+## [0.3.0] - 2026-12-02 (batch 23)
+- New section **As-is: what the November data added**: relay roles, IN8, hot water settings and windows, load scaling off, boiler settings, interim bypass, permanent overrides; as-is clause revision added to the status table.
+
 ## [0.2.2] - 2026-12-01 (batch 22)
 - README: status moved from the title to the status badge; portfolio numbering replaced by the programme steps (A-F) and levels; portfolio badge links to the account page.
 
